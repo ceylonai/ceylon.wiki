@@ -1,5 +1,3 @@
-### Examples
-
 ## Example: Trading Decision Process
 
 Here's a simple example of how to use Ceylon to create a multi-agent system for a trading decision process:
